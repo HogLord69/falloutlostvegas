@@ -192,6 +192,8 @@ figcaption { font-size: 15px; line-height: 1.5; color: var(--dust); }
 .yt-link img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
 .yt-link .btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 .yt-link:hover .btn { background: var(--amber-hi); border-color: var(--amber-hi); }
+.videos + .videos { margin-top: 48px; }
+.yt-frame.w169, .yt-link.w169 img { aspect-ratio: 16 / 9; }
 .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
 .yt { margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--line); }
 
@@ -343,8 +345,10 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
       <dl class="sheet">
         <div><dt>Maps built</dt><span class="dots" aria-hidden="true"></span><dd>9</dd></div>
         <div><dt>Buildings you can enter</dt><span class="dots" aria-hidden="true"></span><dd>7</dd></div>
-        <div><dt>Map pieces converted</dt><span class="dots" aria-hidden="true"></span><dd>894</dd></div>
-        <div><dt>Characters with their own sprites</dt><span class="dots" aria-hidden="true"></span><dd>14</dd></div>
+        <div><dt>Goodsprings map, in hexes</dt><span class="dots" aria-hidden="true"></span><dd>400 &times; 400</dd></div>
+        <div><dt>Pieces on the Goodsprings map</dt><span class="dots" aria-hidden="true"></span><dd>6,108</dd></div>
+        <div><dt>People drawn as sprites</dt><span class="dots" aria-hidden="true"></span><dd>140</dd></div>
+        <div><dt>Creature looks</dt><span class="dots" aria-hidden="true"></span><dd>171</dd></div>
         <div><dt>Animations per character</dt><span class="dots" aria-hidden="true"></span><dd>126</dd></div>
         <div><dt>Ways each animation faces</dt><span class="dots" aria-hidden="true"></span><dd>6</dd></div>
       </dl>
@@ -396,21 +400,57 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <button type="button" class="shot fit" style="--ar: 2258 / 1670"><img src="img/cast/sprite-sheet.png" width="2258" height="1670" loading="lazy" alt="Sprite sheet: the Ranger, the Centurion and the Prime, with and without helmets, each shown walking and attacking with ten weapons"></button>
         <figcaption>The Ranger and the Legion with every weapon: walk, punch, knife, hammer, spear, pistol, SMG, shotgun, flamer, minigun and rocket.</figcaption>
       </figure>
+      <div class="creatures" id="ncr">
+        <h3 class="sub">The NCR</h3>
+        <p>The NCR has moved in: 126 new looks made from New Vegas's NCR people, from troopers, rangers and military police to prospectors, gamblers and the dam's engineers, helmets and all. Each one has the full set of 126 animations facing six ways, and 616 more of the game's characters wear one of them too.</p>
+        <div class="gallery">
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1424 / 860"><img src="img/ncr/ncr-moves.gif" width="1424" height="860" loading="lazy" alt="Eight NCR sprites each doing a different move: walking, running, a punch, a kick, a throw, a hammer swing, a knife slash and picking something up"></button>
+            <figcaption>Eight of them, each doing something different.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1642 / 932"><img src="img/ncr/ncr-armed.gif" width="1642" height="932" loading="lazy" alt="Six NCR sprites drawing and firing a rifle, a pistol, an SMG, a flamer, a minigun and a rocket launcher"></button>
+            <figcaption>Armed: rifle, pistol, SMG, flamer, minigun and rocket launcher.</figcaption>
+          </figure>
+          <figure class="g12">
+            <button type="button" class="shot fit" style="--ar: 1556 / 1168"><img src="img/ncr/ncr-every-look.png" width="1556" height="1168" loading="lazy" alt="Rows of NCR sprites standing side by side, every look in the set"></button>
+            <figcaption>The new looks, standing.</figcaption>
+          </figure>
+        </div>
+      </div>
       <div class="creatures" id="creatures">
         <h3 class="sub">Creatures</h3>
-        <p>Every creature in New Vegas is in: 171 looks, from geckos and deathclaws to cazadores, radscorpions, ghouls and robots. Each one walks, attacks and dies as a Fallout 2 sprite, and the super mutants carry New Vegas's weapons.</p>
+        <p>Every creature in New Vegas is in: 171 looks, from geckos and deathclaws to cazadores, radscorpions, ghouls and robots. Each one walks, attacks and dies as a Fallout 2 sprite.</p>
         <div class="gallery">
-          <figure class="g4">
+          <figure class="g6">
             <button type="button" class="shot fit" style="--ar: 1280 / 788"><img src="img/creatures/deathclaws.png" width="1280" height="788" loading="lazy" alt="Three deathclaw sprites: Deathclaw, Young Deathclaw and Deathclaw Mother"></button>
             <figcaption>Deathclaws.</figcaption>
           </figure>
-          <figure class="g4">
+          <figure class="g6">
             <button type="button" class="shot fit" style="--ar: 1280 / 788"><img src="img/creatures/geckos.png" width="1280" height="788" loading="lazy" alt="Seven gecko sprites: five Fire Geckos, a Golden Gecko and a Gecko"></button>
             <figcaption>Geckos.</figcaption>
           </figure>
-          <figure class="g4">
-            <button type="button" class="shot fit" style="--ar: 1280 / 788"><img src="img/creatures/super-mutants-armed.png" width="1280" height="788" loading="lazy" alt="Four super mutants with a super sledge, an assault carbine, a hunting rifle and a flamer firing"></button>
-            <figcaption>Super mutants with New Vegas's weapons.</figcaption>
+        </div>
+      </div>
+      <div class="creatures" id="super-mutants">
+        <h3 class="sub">Super mutants, reworked</h3>
+        <p>The super mutants have been reworked to look and move closer to the ones in Fallout 1 and 2: Fallout 2's size and stoop, fists, and hair down to the brow. His moves are based on Menace of The New West's animations, but they're not a one-to-one copy: they're retimed to Fallout 2's mutant and played on our reworked body, with the skin matched and our own weapon models, then rendered as sprites. He comes in New Vegas's own armours, as the Nightkin, in leather, in merc clothes and in nothing at all, with or without his hair.</p>
+        <div class="gallery">
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1664 / 932"><img src="img/super-mutants/moves.gif" width="1664" height="932" loading="lazy" alt="Eight reworked super mutants in different armour, each doing a different move: walking, punching, walking with a rocket launcher, dodging, getting hit, and drawing a minigun and a flamer"></button>
+            <figcaption>Eight of them, each doing something different.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 996 / 596"><img src="img/super-mutants/torn-open.gif" width="996" height="596" loading="lazy" alt="Fallout 2's super mutant and the reworked one side by side, both torn open and falling"></button>
+            <figcaption>Torn open: Fallout 2's super mutant on the left, ours on the right.</figcaption>
+          </figure>
+          <figure class="g12">
+            <button type="button" class="shot fit" style="--ar: 1642 / 568"><img src="img/super-mutants/armed.gif" width="1642" height="568" loading="lazy" alt="Three reworked super mutants firing a minigun, a rocket launcher and a flamer"></button>
+            <figcaption>Armed: minigun, rocket launcher and flamer.</figcaption>
+          </figure>
+          <figure class="g12">
+            <button type="button" class="shot fit" style="--ar: 2030 / 680"><img src="img/super-mutants/versions.png" width="2030" height="680" loading="lazy" alt="Two rows of reworked super mutants standing, each in different armour or clothes, with and without hair"></button>
+            <figcaption>19 versions, standing.</figcaption>
           </figure>
         </div>
       </div>
@@ -421,7 +461,7 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
     <div class="wrap">
       <div class="sec-head">
         <h2>Goodsprings</h2>
-        <p>The first town. Its centre is a single 200 by 200 hex map, laid out where New Vegas put everything.</p>
+        <p>The first town. It's a single 400 by 400 hex map, laid out where New Vegas put everything: the town, the hills around it, the schoolhouse, Victor's shack and the south end.</p>
       </div>
       <div class="gallery">
         <figure class="g4">
@@ -437,16 +477,16 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
           <figcaption>The opening scene at the graveside, from the film.</figcaption>
         </figure>
         <figure class="g6">
-          <button type="button" class="shot fit" style="--ar: 1520 / 1108"><img src="img/places/house-roof-on.png" width="1520" height="1108" loading="lazy" alt="A long dark wooden house at the south end of Goodsprings with its roof on, a corn patch beside it"></button>
+          <button type="button" class="shot fit" style="--ar: 1680 / 1228"><img src="img/places/house-roof-on.jpg" width="1680" height="1228" loading="lazy" alt="A long dark wooden house in Goodsprings with its roof on, a corn patch in front and a man standing by the fence"></button>
           <figcaption>A Goodsprings house on the town map, roof on.</figcaption>
         </figure>
         <figure class="g6">
-          <button type="button" class="shot fit" style="--ar: 1520 / 1108"><img src="img/places/house-roof-off.png" width="1520" height="1108" loading="lazy" alt="The same house with its roof lifted off, showing its furnished rooms inside the walls"></button>
-          <figcaption>Walk in and the roof lifts off, as in Fallout 2. New Vegas's rooms sit inside the house's own walls.</figcaption>
+          <button type="button" class="shot fit" style="--ar: 1680 / 1228"><img src="img/places/house-roof-off.jpg" width="1680" height="1228" loading="lazy" alt="The same house with its roof lifted off and its near walls hidden, showing its furnished rooms"></button>
+          <figcaption>Walk in and the roof lifts off, as in Fallout 2, and the walls nearest you hide so you can see the rooms. New Vegas's rooms sit inside the house's own walls.</figcaption>
         </figure>
         <figure class="g12">
-          <button type="button" class="shot fit" style="--ar: 2000 / 948"><img src="img/places/goodsprings-map.jpg" width="2000" height="948" loading="lazy" alt="The whole Goodsprings town centre map as one isometric diamond"></button>
-          <figcaption>The whole town centre: 40,000 hexes.</figcaption>
+          <button type="button" class="shot fit" style="--ar: 2400 / 1217"><img src="img/places/goodsprings-400.jpg" width="2400" height="1217" loading="lazy" alt="The whole Goodsprings map as one isometric diamond: the town in the middle, rocky hills all round it"></button>
+          <figcaption>The whole map: 160,000 hexes, four times the old one, with 6,108 pieces on it.</figcaption>
         </figure>
       </div>
     </div>
@@ -478,6 +518,10 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/_k3PM5wvrG0" title="Fallout: Lost Vegas, the opening scene" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <figcaption>The opening scene, staged in the engine and cut as a film. 1 min 22 s, with sound. <a href="https://youtu.be/_k3PM5wvrG0" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
       </figure>
+      <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/sxidjhkG7_g" title="Fallout: Lost Vegas, Happy Thanksgiving" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>Happy Thanksgiving from Goodsprings. The whole town threw a party, and a super mutant showed up to dance. <a href="https://youtu.be/sxidjhkG7_g" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
       <div class="row yt">
         <p>More videos go up on my YouTube channel.</p>
         <a class="btn" href="https://www.youtube.com/@HogLord69" target="_blank" rel="noopener">YouTube: HogLord69</a>
@@ -495,14 +539,16 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div>
           <h3 class="sub">Built so far</h3>
           <ul class="ticks">
-            <li>Goodsprings town centre</li>
+            <li>Goodsprings at 400 by 400 hexes: the town, its hills, the schoolhouse, Victor's shack and the south end</li>
             <li>The Prospector Saloon, which you walk into on the town map</li>
             <li>The General Store, Doc Mitchell's house, the gas station and three homes, each behind a working door</li>
             <li>Goodsprings Cemetery</li>
             <li>The opening scene, as the start of the game and as a film</li>
             <li>A house you walk into Fallout 2's way: the roof lifts off and the room sits inside its walls</li>
             <li>14 characters as sprites, with their lines from New Vegas</li>
+            <li>The NCR: 126 looks, each with the full set of animations</li>
             <li>Every New Vegas creature as a Fallout 2 sprite: 171 looks that walk, attack and die</li>
+            <li>Super mutants reworked closer to Fallout 1 and 2</li>
             <li>An open-source Fallout 2 engine with Dustlight's new lighting merged in</li>
           </ul>
         </div>
@@ -510,15 +556,33 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
           <h3 class="sub">Next</h3>
           <ul class="ticks todo">
             <li>The rest of Goodsprings' buildings, entered the same way as that house</li>
-            <li>The south end of town: the schoolhouse, Victor's shack and one more house</li>
+            <li>The insides of the schoolhouse, Victor's shack and the cave</li>
             <li>The two houses to the north</li>
+            <li>Everyone else in New Vegas as a sprite: 258 more looks, being drawn now</li>
             <li>Goodsprings Source</li>
             <li>Then the road out of town, and the rest of the Mojave</li>
           </ul>
         </div>
       </div>
       <div class="log">
-        <h3 class="sub">Devlog <time datetime="2026-11-25">25 November 2026</time></h3>
+        <h3 class="sub">Devlog <time datetime="2026-12-02">2 December 2026</time></h3>
+        <ul>
+          <li><strong>Goodsprings got bigger</strong><span>The town map is now 400 by 400 hexes, four times what it was, so the edge of the map isn't right on top of you any more. It takes in the hills around town, the schoolhouse, Victor's shack and the south end. The engine was changed to load maps this big.</span></li>
+          <li><strong>Gloves on</strong><span>People wear their outfit's gloves and backpacks now, read from the outfit the way New Vegas does it. Before, most armour left bare hands showing.</span></li>
+          <li><strong>Everyone else is next</strong><span>Every other person New Vegas uses is getting a sprite: 258 more looks, shared by 1,667 characters, being drawn now. Another 616 wear one of the NCR's.</span></li>
+        </ul>
+        <h3 class="sub log-older"><time datetime="2026-12-01">1 December 2026</time></h3>
+        <ul>
+          <li><strong>The NCR moves in</strong><span>126 NCR looks, from troopers and rangers to prospectors and the dam's engineers, each with the full set of animations.</span></li>
+          <li><strong>Walls that get out of the way</strong><span>In the house you can walk into, the walls nearest you now hide along with the roof while you're inside, so you can see into the rooms.</span></li>
+          <li><strong>Two hands on the hammer</strong><span>The women hold the sledgehammer across the body in both hands, the way Fallout 2's women do.</span></li>
+        </ul>
+        <h3 class="sub log-older"><time datetime="2026-11-26">26 November 2026</time></h3>
+        <ul>
+          <li><strong>Super mutants, reworked</strong><span>The super mutants look and move closer to Fallout 1 and 2's. Their moves are based on Menace of The New West's animations, retimed and reworked for our mutant, and they come in New Vegas's armours, as the Nightkin and more.</span></li>
+          <li><strong>Happy Thanksgiving</strong><span>A short video from Goodsprings went up on YouTube.</span></li>
+        </ul>
+        <h3 class="sub log-older"><time datetime="2026-11-25">25 November 2026</time></h3>
         <ul>
           <li><strong>Every way to die</strong><span>Everyone in the cast has Fallout 2's full set of deaths: shot through, cut in half, burned, melted, zapped to ash and blown apart. When someone is blown apart, the pieces are cut from their own body.</span></li>
           <li><strong>The flamer held low</strong><span>The flamer is gripped at its handle and carried at the hip, the way Fallout 2's people carry it, and its flame lights the one holding it.</span></li>
