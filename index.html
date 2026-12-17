@@ -193,6 +193,7 @@ figcaption { font-size: 15px; line-height: 1.5; color: var(--dust); }
 .yt-link .btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 .yt-link:hover .btn { background: var(--amber-hi); border-color: var(--amber-hi); }
 .videos + .videos { margin-top: 48px; }
+    .shorts { max-width: 980px; margin: 28px 0 0; font-size: 15px; line-height: 1.5; color: var(--dust); }
 .yt-frame.w169, .yt-link.w169 img { aspect-ratio: 16 / 9; }
 .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
 .yt { margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--line); }
@@ -515,6 +516,14 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <h2>Videos</h2>
       </div>
       <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/d_s-cR65l4M" title="Fallout: Lost Vegas, Goodsprings gameplay" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>Goodsprings, played in the game: you wake up at Doc Mitchell's, walk into every building in town, talk to people with real faces and their New Vegas voices, and help the town stand up to Joe Cobb. 12 min 33 s, with sound. <a href="https://youtu.be/d_s-cR65l4M" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+      <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/C_2qJLKnXks" title="Fallout: Lost Vegas, the New Vegas intro" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>New Vegas's intro, remade in Fallout 2. 4 min 55 s, with sound. <a href="https://youtu.be/C_2qJLKnXks" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+      <figure class="videos">
         <div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/_k3PM5wvrG0" title="Fallout: Lost Vegas, the opening scene" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <figcaption>The opening scene, staged in the engine and cut as a film. 1 min 22 s, with sound. <a href="https://youtu.be/_k3PM5wvrG0" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
       </figure>
@@ -522,6 +531,7 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/sxidjhkG7_g" title="Fallout: Lost Vegas, Happy Thanksgiving" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <figcaption>Happy Thanksgiving from Goodsprings. The whole town threw a party, and a super mutant showed up to dance. <a href="https://youtu.be/sxidjhkG7_g" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
       </figure>
+      <p class="shorts">Shorts: <a href="https://youtube.com/shorts/nMTY1cDYbKs" target="_blank" rel="noopener">New Vegas's people as Fallout 2 talking heads</a>, <a href="https://youtube.com/shorts/sVdKYtMBIfw" target="_blank" rel="noopener">What if New Vegas came out in 1998?</a>, <a href="https://youtube.com/shorts/GiaHiZqdUDI" target="_blank" rel="noopener">The game was rigged from the start</a>, <a href="https://youtube.com/shorts/axE5inUEtfc" target="_blank" rel="noopener">New Vegas super mutants in Fallout 2</a>.</p>
       <div class="row yt">
         <p>More videos go up on my YouTube channel.</p>
         <a class="btn" href="https://www.youtube.com/@HogLord69" target="_blank" rel="noopener">YouTube: HogLord69</a>
@@ -544,10 +554,15 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
             <li>The General Store, Doc Mitchell's house, the gas station and three homes, each behind a working door</li>
             <li>Goodsprings Cemetery</li>
             <li>The opening scene, as the start of the game and as a film</li>
-            <li>A house you walk into Fallout 2's way: the roof lifts off and the room sits inside its walls</li>
+            <li>All ten buildings in town, walked into Fallout 2's way: the roof lifts off and the rooms sit inside their walls</li>
+            <li>Making your character with Doc Mitchell, the way New Vegas does it</li>
+            <li>Talking heads for eight people in Goodsprings, with their New Vegas voices</li>
+            <li>Sunny's lesson, Goodsprings Source on a map of its own, and Ringo and Joe Cobb's fight for the town</li>
+            <li>Every line of New Vegas dialogue brought over with its voice: 61,271 recordings</li>
             <li>14 characters as sprites, with their lines from New Vegas</li>
             <li>The NCR: 126 looks, each with the full set of animations</li>
             <li>Every New Vegas creature as a Fallout 2 sprite: 171 looks that walk, attack and die</li>
+            <li>Almost 400 more people as sprites, made from how they look in New Vegas</li>
             <li>Super mutants reworked closer to Fallout 1 and 2</li>
             <li>An open-source Fallout 2 engine with Dustlight's new lighting merged in</li>
           </ul>
@@ -555,17 +570,23 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div>
           <h3 class="sub">Next</h3>
           <ul class="ticks todo">
-            <li>The rest of Goodsprings' buildings, entered the same way as that house</li>
-            <li>The insides of the schoolhouse, Victor's shack and the cave</li>
+            <li>Every piece of furniture put where it belongs inside the buildings</li>
+            <li>Finish testing Goodsprings' quests</li>
+            <li>The inside of the cave</li>
             <li>The two houses to the north</li>
-            <li>Everyone else in New Vegas as a sprite: 258 more looks, being drawn now</li>
-            <li>Goodsprings Source</li>
             <li>Then the road out of town, and the rest of the Mojave</li>
           </ul>
         </div>
       </div>
       <div class="log">
-        <h3 class="sub">Devlog <time datetime="2026-12-02">2 December 2026</time></h3>
+        <h3 class="sub">Devlog <time datetime="2026-12-17">17 December 2026</time></h3>
+        <ul>
+          <li><strong>Goodsprings, played</strong><span>A 12-minute video of the actual game: you wake up at Doc Mitchell's and make your character with him, walk into every building in town, take Sunny's lesson, clear the geckos at Goodsprings Source, and pick a side between Ringo and Joe Cobb.</span></li>
+          <li><strong>Talking heads</strong><span>Eight people in Goodsprings have talking heads, made from their own New Vegas faces to look like painted clay, and they speak with their real New Vegas voices, over 1,200 lines between them. They nod, blink and look away, and their lips match the words.</span></li>
+          <li><strong>A real gunfight</strong><span>Until this week nobody in town could fight. Stand with the town against the Powder Gangers and it's a real gunfight in the real game.</span></li>
+          <li><strong>Every voice in New Vegas</strong><span>A tool brings over every line of New Vegas dialogue with its recording: 61,271 of them, from the whole game and all four add-ons. When I build a town, its people's voices are already there.</span></li>
+        </ul>
+        <h3 class="sub log-older"><time datetime="2026-12-02">2 December 2026</time></h3>
         <ul>
           <li><strong>Goodsprings got bigger</strong><span>The town map is now 400 by 400 hexes, four times what it was, so the edge of the map isn't right on top of you any more. It takes in the hills around town, the schoolhouse, Victor's shack and the south end. The engine was changed to load maps this big.</span></li>
           <li><strong>Gloves on</strong><span>People wear their outfit's gloves and backpacks now, read from the outfit the way New Vegas does it. Before, most armour left bare hands showing.</span></li>
@@ -639,14 +660,19 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div class="feature-head">
           <div>
             <h3 class="feature-title">Fallout: Redwell</h3>
-            <p>My other mod: a new Fallout 2 game set in West Texas, with its own towns, people and creatures. The demo is playable now, with Redwell, Clairemont, Lamesa, the Midland Ruins and Webb Airbase. It is listed on GitHub as FOC.</p>
+            <p>My other mod: a new Fallout 2 game set in West Texas, with its own towns, people and creatures. Demo 0.8 is out now, with Redwell and Clairemont to play.</p>
           </div>
-          <a class="btn" href="https://github.com/HogLord69/FOC-demo" target="_blank" rel="noopener">Get the demo</a>
+          <a class="btn" href="https://github.com/HogLord69/Fallout-Redwell-Demo" target="_blank" rel="noopener">Get the demo</a>
         </div>
+        <figure class="videos">
+          <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/M_-vO3anqVo" title="Fallout: Redwell and M.U.C.K. showcase" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <figcaption>The Redwell and M.U.C.K. showcase: Odessa, the Puuku Ranch, the Midland Ruins, and my free tool for making Fallout 2 characters. 6 min 58 s, with sound. <a href="https://youtu.be/M_-vO3anqVo" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+        </figure>
         <figure class="videos">
           <div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/RhWrL2q1A0A" title="Fallout: Redwell, the trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
           <figcaption>The Fallout: Redwell trailer. 4 min 28 s, with sound. <a href="https://youtu.be/RhWrL2q1A0A" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
         </figure>
+        <p class="shorts">Shorts: <a href="https://youtube.com/shorts/dRsV8-Gmi2k" target="_blank" rel="noopener">The biggest town in my Fallout 2 mod</a>, <a href="https://youtube.com/shorts/9iVr4Q--pz0" target="_blank" rel="noopener">I'm making a Fallout 2 mod set in West Texas</a>, <a href="https://youtube.com/shorts/Aja2XiHbdsU" target="_blank" rel="noopener">War never changes... not even in Texas</a>, <a href="https://youtube.com/shorts/dpuHOxJbs4I" target="_blank" rel="noopener">Before and after: rebuilding my Fallout 2 town</a>, <a href="https://youtube.com/shorts/Q5JUrYuzjN0" target="_blank" rel="noopener">Turn a 3D model into a Fallout 2 character</a>.</p>
         <div class="gallery">
           <figure class="g12">
             <button type="button" class="shot" style="--ar: 1700 / 732"><img src="img/redwell/town.jpg" width="1700" height="732" loading="lazy" alt="Lamesa Depot from above: a fenced town of shacks and warehouses"></button>
