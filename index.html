@@ -320,13 +320,13 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
 
 <main id="top">
   <section class="hero">
-    <img class="hero-img" src="img/hero.jpg" width="1500" height="850" alt="The Prospector Saloon and the Goodsprings General Store, seen from above in Fallout 2's isometric view">
+    <img class="hero-img" src="img/hero.jpg" width="1920" height="880" alt="The Prospector Saloon in Goodsprings, seen from above in Fallout 2's isometric view, with Easy Pete on the porch">
     <div class="wrap hero-in">
       <p class="kicker">A Fallout 2 total conversion by HogLord</p>
       <h1><span class="h1-a">Fallout:</span> <span class="h1-b">Lost Vegas</span></h1>
       <p class="hero-lead">Fallout: New Vegas, rebuilt in Fallout 2.</p>
       <p class="actions">
-        <a class="btn" href="#videos">Watch the opening</a>
+        <a class="btn" href="#videos">Watch the videos</a>
         <a class="btn btn-ghost" href="#cast">Meet the cast</a>
       </p>
       <p class="hero-note">In development.</p>
@@ -344,14 +344,14 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         </div>
       </div>
       <dl class="sheet">
-        <div><dt>Maps built</dt><span class="dots" aria-hidden="true"></span><dd>9</dd></div>
-        <div><dt>Buildings you can enter</dt><span class="dots" aria-hidden="true"></span><dd>7</dd></div>
+        <div><dt>Places on the world map</dt><span class="dots" aria-hidden="true"></span><dd>9</dd></div>
+        <div><dt>Maps built</dt><span class="dots" aria-hidden="true"></span><dd>15</dd></div>
+        <div><dt>Buildings you can enter</dt><span class="dots" aria-hidden="true"></span><dd>40</dd></div>
         <div><dt>Goodsprings map, in hexes</dt><span class="dots" aria-hidden="true"></span><dd>400 &times; 400</dd></div>
-        <div><dt>Pieces on the Goodsprings map</dt><span class="dots" aria-hidden="true"></span><dd>6,108</dd></div>
-        <div><dt>People drawn as sprites</dt><span class="dots" aria-hidden="true"></span><dd>140</dd></div>
+        <div><dt>Talking heads</dt><span class="dots" aria-hidden="true"></span><dd>19</dd></div>
+        <div><dt>People drawn as sprites</dt><span class="dots" aria-hidden="true"></span><dd>398</dd></div>
         <div><dt>Creature looks</dt><span class="dots" aria-hidden="true"></span><dd>171</dd></div>
         <div><dt>Animations per character</dt><span class="dots" aria-hidden="true"></span><dd>126</dd></div>
-        <div><dt>Ways each animation faces</dt><span class="dots" aria-hidden="true"></span><dd>6</dd></div>
       </dl>
     </div>
   </section>
@@ -401,6 +401,20 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <button type="button" class="shot fit" style="--ar: 2258 / 1670"><img src="img/cast/sprite-sheet.png" width="2258" height="1670" loading="lazy" alt="Sprite sheet: the Ranger, the Centurion and the Prime, with and without helmets, each shown walking and attacking with ten weapons"></button>
         <figcaption>The Ranger and the Legion with every weapon: walk, punch, knife, hammer, spear, pistol, SMG, shotgun, flamer, minigun and rocket.</figcaption>
       </figure>
+      <div class="creatures" id="companions">
+        <h3 class="sub">The companions</h3>
+        <p>All eight New Vegas companions are in, standing where New Vegas puts them. Each one has a talking head and their real New Vegas voice, 3,356 recorded lines between them. They can't join you yet.</p>
+        <div class="gallery">
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1558 / 962"><img src="img/companions/heads-1.gif" width="1558" height="962" loading="lazy" alt="Four talking heads, blinking and looking around: Veronica in her hood, Boone in his red beret, Cass in her hat and Arcade in his glasses"></button>
+            <figcaption>Veronica, Boone, Cass and Arcade.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1558 / 962"><img src="img/companions/heads-2.gif" width="1558" height="962" loading="lazy" alt="Four talking heads, blinking and looking around: Raul, Lily in her straw hat, Rex with his brain under glass, and ED-E"></button>
+            <figcaption>Raul, Lily, Rex and ED-E.</figcaption>
+          </figure>
+        </div>
+      </div>
       <div class="creatures" id="ncr">
         <h3 class="sub">The NCR</h3>
         <p>The NCR has moved in: 126 new looks made from New Vegas's NCR people, from troopers, rangers and military police to prospectors, gamblers and the dam's engineers, helmets and all. Each one has the full set of 126 animations facing six ways, and 616 more of the game's characters wear one of them too.</p>
@@ -461,42 +475,112 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
   <section class="sec" id="places">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Goodsprings</h2>
-        <p>The first town. It's a single 400 by 400 hex map, laid out where New Vegas put everything: the town, the hills around it, the schoolhouse, Victor's shack and the south end.</p>
+        <h2>The Mojave</h2>
+        <p>The world map is the Mojave itself, seen from straight above and made from New Vegas's own land, roads and buildings. Nine places are on it so far, and you can travel to all of them from the start of a new game.</p>
       </div>
       <div class="gallery">
-        <figure class="g6">
-          <button type="button" class="shot"><img src="img/places/gs-saloon.jpg" width="1440" height="960" loading="lazy" alt="The Prospector Saloon with its roof off: the long bar, tables and people inside, a pickup parked out front"></button>
-          <figcaption>The Prospector Saloon. Walk in and the roof comes off, as in Fallout 2.</figcaption>
+        <figure class="g8">
+          <button type="button" class="shot fit" style="--ar: 1400 / 1288"><img src="img/places/world-map.jpg" width="1400" height="1288" loading="lazy" alt="The Mojave from straight above, with green circles on Goodsprings, Primm, the Mojave Outpost, Novac, Black Mountain, the 188 Trading Post, Freeside, the Old Mormon Fort and Jacobstown"></button>
+          <figcaption>The world map, with every place built so far.</figcaption>
         </figure>
-        <figure class="g6">
-          <button type="button" class="shot"><img src="img/places/gs-store.jpg" width="1440" height="960" loading="lazy" alt="The General Store with its roof off, its shelves and counter inside, next to the Prospector Saloon's sign"></button>
-          <figcaption>The General Store, next door to the saloon.</figcaption>
-        </figure>
-        <figure class="g4">
-          <button type="button" class="shot"><img src="img/places/gs-schoolhouse.jpg" width="1440" height="960" loading="lazy" alt="The red schoolhouse with its roof off, and the player standing outside its door"></button>
-          <figcaption>The schoolhouse.</figcaption>
-        </figure>
-        <figure class="g4">
-          <button type="button" class="shot"><img src="img/places/gs-house.jpg" width="1440" height="960" loading="lazy" alt="A white house with its roof off, its rooms furnished, and a fenced vegetable patch beside it"></button>
-          <figcaption>One of the houses. Each is built from New Vegas's own house.</figcaption>
-        </figure>
-        <figure class="g4">
-          <button type="button" class="shot"><img src="img/places/opening-scene.jpg" width="1280" height="640" loading="lazy" alt="Night at the cemetery: Benny aims a pistol at the kneeling Courier while two Great Khans watch"></button>
-          <figcaption>The opening scene at the graveside, from the film.</figcaption>
-        </figure>
-        <figure class="g6">
-          <button type="button" class="shot"><img src="img/places/gs-sunny.jpg" width="1440" height="960" loading="lazy" alt="Behind the saloon: sarsaparilla bottles lined up on a fence, the player, and Sunny Smiles with her dog"></button>
-          <figcaption>Sunny's lesson: the bottles on the fence behind the saloon.</figcaption>
-        </figure>
-        <figure class="g6">
-          <button type="button" class="shot"><img src="img/places/gs-gunfight.jpg" width="1440" height="960" loading="lazy" alt="A gunfight in front of the saloon: townsfolk with guns drawn, Powder Gangers down in the road"></button>
-          <figcaption>The Powder Gangers come for Ringo, and the town fights back.</figcaption>
-        </figure>
-        <figure class="g12">
-          <button type="button" class="shot fit" style="--ar: 2000 / 883"><img src="img/places/goodsprings-map.jpg" width="2000" height="883" loading="lazy" alt="The whole Goodsprings map as one isometric diamond: the town in the middle, roads and rocky hills all round it"></button>
-          <figcaption>The whole map: 160,000 hexes, with the town in the middle and the hills all round it.</figcaption>
-        </figure>
+        <div class="g4">
+          <h3 class="sub">Who's where</h3>
+          <ul class="ticks">
+            <li><span><strong>Goodsprings</strong><br><span style="color: var(--dust)">Where you start</span></span></li>
+            <li><span><strong>188 Trading Post</strong><br><span style="color: var(--dust)">Veronica</span></span></li>
+            <li><span><strong>Novac</strong><br><span style="color: var(--dust)">Boone</span></span></li>
+            <li><span><strong>Mojave Outpost</strong><br><span style="color: var(--dust)">Cass</span></span></li>
+            <li><span><strong>Old Mormon Fort</strong><br><span style="color: var(--dust)">Arcade</span></span></li>
+            <li><span><strong>Black Mountain</strong><br><span style="color: var(--dust)">Raul</span></span></li>
+            <li><span><strong>Jacobstown</strong><br><span style="color: var(--dust)">Lily</span></span></li>
+            <li><span><strong>Freeside</strong><br><span style="color: var(--dust)">Rex</span></span></li>
+            <li><span><strong>Primm</strong><br><span style="color: var(--dust)">ED-E</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="creatures" id="goodsprings">
+        <h3 class="sub">Goodsprings</h3>
+        <p>The first town. It's a single 400 by 400 hex map, laid out where New Vegas put everything: the town, the hills around it, the schoolhouse, Victor's shack and the south end. You can walk into all ten buildings, and every wall of them has just been gone over, inside and out.</p>
+        <div class="gallery">
+          <figure class="g6">
+            <button type="button" class="shot"><img src="img/places/gs-saloon.jpg" width="1440" height="960" loading="lazy" alt="The Prospector Saloon with its roof off: booths along the back wall, the long bar, a pool table, and people standing inside"></button>
+            <figcaption>The Prospector Saloon. Walk in and the roof comes off, as in Fallout 2.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot"><img src="img/places/gs-store.jpg" width="1440" height="960" loading="lazy" alt="The General Store with its roof off and Chet behind his counter, next to the Prospector Saloon's sign"></button>
+            <figcaption>The General Store, next door to the saloon.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-doc.jpg" width="1440" height="960" loading="lazy" alt="Doc Mitchell's house with its roof off: a hallway with a long rug, bedrooms and a kitchen"></button>
+            <figcaption>Doc Mitchell's house, where you wake up.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-house.jpg" width="1440" height="960" loading="lazy" alt="A white house with its roof off, its living room, kitchen and bedroom furnished, and a fenced vegetable patch in front"></button>
+            <figcaption>One of the houses. Each is built from New Vegas's own house.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-schoolhouse.jpg" width="1440" height="960" loading="lazy" alt="The red schoolhouse with its roof off, overturned desks and mantises inside"></button>
+            <figcaption>The schoolhouse, and what lives in it.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-gas.jpg" width="1440" height="960" loading="lazy" alt="The gas station with its roof off, Ringo inside with the player, and old pumps out front"></button>
+            <figcaption>The gas station, where Ringo hides.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-sunny.jpg" width="1440" height="960" loading="lazy" alt="Behind the saloon: sarsaparilla bottles lined up on a fence, the player, and Sunny Smiles with her dog"></button>
+            <figcaption>Sunny's lesson: the bottles on the fence behind the saloon.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/gs-gunfight.jpg" width="1440" height="960" loading="lazy" alt="A gunfight in front of the saloon: townsfolk with guns drawn, Powder Gangers down in the road"></button>
+            <figcaption>The Powder Gangers come for Ringo, and the town fights back.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 1280 / 640"><img src="img/places/opening-scene.jpg" width="1280" height="640" loading="lazy" alt="Night at the cemetery: Benny aims a pistol at the kneeling Courier while two Great Khans watch"></button>
+            <figcaption>The opening scene at the graveside, from the film.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot fit" style="--ar: 2000 / 883"><img src="img/places/goodsprings-map.jpg" width="2000" height="883" loading="lazy" alt="The whole Goodsprings map as one isometric diamond: the town in the middle, roads and rocky hills all round it"></button>
+            <figcaption>The whole map on 17 December: 160,000 hexes, with the town in the middle and the hills all round it.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="creatures" id="towns">
+        <h3 class="sub">The companions' towns</h3>
+        <p>The eight places where New Vegas's companions wait for you, with their people and about thirty buildings you can walk into. A few insides are still missing, like the Bison Steve and the upper floors in Freeside, and Black Mountain is only its summit for now.</p>
+        <div class="gallery">
+          <figure class="g6">
+            <button type="button" class="shot"><img src="img/places/outpost.jpg" width="1440" height="960" loading="lazy" alt="The Mojave Outpost's bar with its roof off: the bar, a kitchen, rows of bunks, and Cass beside the player"></button>
+            <figcaption>The Mojave Outpost. Cass is in the bar.</figcaption>
+          </figure>
+          <figure class="g6">
+            <button type="button" class="shot"><img src="img/places/novac.jpg" width="1440" height="960" loading="lazy" alt="Dinky the giant dinosaur next to the Novac motel's office, with the No Vacancy sign lying by the road"></button>
+            <figcaption>Novac, and Dinky the dinosaur.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/jacobstown.jpg" width="1440" height="960" loading="lazy" alt="Lily and the player in the snow beside Jacobstown's wooden gate sign, among pine trees"></button>
+            <figcaption>Jacobstown. That's Lily in the straw hat.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/freeside.jpg" width="1440" height="960" loading="lazy" alt="A ruined street under Freeside's big neon sign"></button>
+            <figcaption>Freeside.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/primm.jpg" width="1440" height="960" loading="lazy" alt="The Mojave Express building in Primm from above, its name in big letters round the roof"></button>
+            <figcaption>Primm. ED-E is inside the Mojave Express.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/tp188.jpg" width="1440" height="960" loading="lazy" alt="Veronica and the player beside a stall with a blue tarp under the overpass at the 188"></button>
+            <figcaption>The 188 Trading Post, with Veronica.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/mormon-fort.jpg" width="1440" height="960" loading="lazy" alt="Tents inside the Old Mormon Fort's walls, with doctors in white coats between them"></button>
+            <figcaption>The Old Mormon Fort.</figcaption>
+          </figure>
+          <figure class="g4">
+            <button type="button" class="shot"><img src="img/places/black-mountain.jpg" width="1440" height="960" loading="lazy" alt="A building on Black Mountain with its roof off, full of desks and radio equipment"></button>
+            <figcaption>Black Mountain.</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -524,8 +608,20 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <h2>Videos</h2>
       </div>
       <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/RUlJJwZjJXc" title="Fallout New Vegas companions in Fallout 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>All eight New Vegas companions in Fallout 2, met where New Vegas puts them, with their real voices. 10 min 57 s, with sound. <a href="https://youtu.be/RUlJJwZjJXc" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+      <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/kOkufh9FkkI" title="I Put Benny From New Vegas in Fallout 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>Benny gets his talking head, for Christmas. 1 min 17 s, with sound. <a href="https://youtu.be/kOkufh9FkkI" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+      <figure class="videos">
         <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/d_s-cR65l4M" title="Fallout: Lost Vegas, Goodsprings gameplay" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <figcaption>Goodsprings, played in the game: you wake up at Doc Mitchell's, walk into every building in town, talk to people with real faces and their New Vegas voices, and help the town stand up to Joe Cobb. 12 min 33 s, with sound. <a href="https://youtu.be/d_s-cR65l4M" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+      <figure class="videos">
+        <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/kQ4ltOp9Q98" title="I Put Victor From New Vegas in Fallout 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>Victor's new talking head, Sunny's shooting lesson, and an early world map that has been replaced since. 4 min 23 s, with sound. <a href="https://youtu.be/kQ4ltOp9Q98" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
       </figure>
       <figure class="videos">
         <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/C_2qJLKnXks" title="Fallout: Lost Vegas, the New Vegas intro" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -539,7 +635,7 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div class="yt-frame w169"><iframe src="https://www.youtube-nocookie.com/embed/sxidjhkG7_g" title="Fallout: Lost Vegas, Happy Thanksgiving" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <figcaption>Happy Thanksgiving from Goodsprings. The whole town threw a party, and a super mutant showed up to dance. <a href="https://youtu.be/sxidjhkG7_g" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
       </figure>
-      <p class="shorts">Shorts: <a href="https://youtube.com/shorts/nMTY1cDYbKs" target="_blank" rel="noopener">New Vegas's people as Fallout 2 talking heads</a>, <a href="https://youtube.com/shorts/sVdKYtMBIfw" target="_blank" rel="noopener">What if New Vegas came out in 1998?</a>, <a href="https://youtube.com/shorts/GiaHiZqdUDI" target="_blank" rel="noopener">The game was rigged from the start</a>, <a href="https://youtube.com/shorts/axE5inUEtfc" target="_blank" rel="noopener">New Vegas super mutants in Fallout 2</a>.</p>
+      <p class="shorts">Shorts: <a href="https://youtube.com/shorts/coUhwFccmlU" target="_blank" rel="noopener">All 8 New Vegas companions in Fallout 2</a>, <a href="https://youtube.com/shorts/kBLPvIOPTpY" target="_blank" rel="noopener">Pause to get your New Vegas weapon</a>, <a href="https://youtube.com/shorts/FubcNnwawe8" target="_blank" rel="noopener">Pause to get your New Vegas armor</a>, <a href="https://youtube.com/shorts/849sgWfUxhI" target="_blank" rel="noopener">Can you name these New Vegas places?</a>, <a href="https://youtube.com/shorts/zlEvMvV5L-c" target="_blank" rel="noopener">Sunny's shooting lesson, but it's Fallout 2</a>, <a href="https://youtube.com/shorts/aN1UOpLj-Fg" target="_blank" rel="noopener">It took 3 tries to get Victor into Fallout 2</a>, <a href="https://youtube.com/shorts/nMTY1cDYbKs" target="_blank" rel="noopener">New Vegas's people as Fallout 2 talking heads</a>, <a href="https://youtube.com/shorts/sVdKYtMBIfw" target="_blank" rel="noopener">What if New Vegas came out in 1998?</a>, <a href="https://youtube.com/shorts/GiaHiZqdUDI" target="_blank" rel="noopener">The game was rigged from the start</a>, <a href="https://youtube.com/shorts/axE5inUEtfc" target="_blank" rel="noopener">New Vegas super mutants in Fallout 2</a>.</p>
       <div class="row yt">
         <p>More videos go up on my YouTube channel.</p>
         <a class="btn" href="https://www.youtube.com/@HogLord69" target="_blank" rel="noopener">YouTube: HogLord69</a>
@@ -551,26 +647,28 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
     <div class="wrap">
       <div class="sec-head">
         <h2>Where it stands</h2>
-        <p>Lost Vegas is early. Goodsprings is being built first, and nothing is out to download yet.</p>
+        <p>Lost Vegas is early. Goodsprings is being finished first, the companions' eight places are built around it, and nothing is out to download yet.</p>
       </div>
       <div class="status">
         <div>
           <h3 class="sub">Built so far</h3>
           <ul class="ticks">
             <li>Goodsprings at 400 by 400 hexes: the town, its hills, the schoolhouse, Victor's shack and the south end</li>
-            <li>The Prospector Saloon, which you walk into on the town map</li>
-            <li>The General Store, Doc Mitchell's house, the gas station and three homes, each behind a working door</li>
-            <li>Goodsprings Cemetery</li>
+            <li>Goodsprings Cemetery, Goodsprings Source and the cave</li>
+            <li>The Mojave world map, with nine places you can travel to</li>
+            <li>Novac, Primm, Freeside, the Mojave Outpost, Black Mountain, Jacobstown, the Old Mormon Fort and the 188 Trading Post, with about thirty buildings you can walk into</li>
+            <li>All eight companions, with talking heads and 3,356 of their New Vegas lines</li>
             <li>The opening scene, as the start of the game and as a film</li>
-            <li>All ten buildings in town, walked into Fallout 2's way: the roof lifts off and the rooms sit inside their walls</li>
+            <li>All ten buildings in Goodsprings, walked into Fallout 2's way: the roof lifts off and the rooms sit inside their walls</li>
             <li>Making your character with Doc Mitchell, the way New Vegas does it</li>
-            <li>Talking heads for eight people in Goodsprings, with their New Vegas voices</li>
-            <li>Sunny's lesson, Goodsprings Source on a map of its own, and Ringo and Joe Cobb's fight for the town</li>
+            <li>Talking heads for eight people in Goodsprings, and for Benny, Jessup and McMurphy, with their New Vegas voices</li>
+            <li>Sunny's lesson, and Ringo and Joe Cobb's fight for the town</li>
+            <li>819 of New Vegas's items</li>
             <li>Every line of New Vegas dialogue brought over with its voice: 61,271 recordings</li>
             <li>14 characters as sprites, with their lines from New Vegas</li>
             <li>The NCR: 126 looks, each with the full set of animations</li>
             <li>Every New Vegas creature as a Fallout 2 sprite: 171 looks that walk, attack and die</li>
-            <li>Almost 400 more people as sprites, made from how they look in New Vegas</li>
+            <li>Everyone else in New Vegas: 258 more looks, which makes 398 people in all</li>
             <li>Super mutants reworked closer to Fallout 1 and 2</li>
             <li>An open-source Fallout 2 engine with Dustlight's new lighting merged in</li>
           </ul>
@@ -578,16 +676,27 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <div>
           <h3 class="sub">Next</h3>
           <ul class="ticks todo">
-            <li>Every piece of furniture put where it belongs inside the buildings</li>
             <li>Finish testing Goodsprings' quests</li>
-            <li>The inside of the cave</li>
-            <li>The two houses to the north</li>
-            <li>Then the road out of town, and the rest of the Mojave</li>
+            <li>Companions who join you, follow you and take orders</li>
+            <li>The insides still missing: the Bison Steve in Primm, the upper floors in Freeside and Jacobstown's lodge</li>
+            <li>The rest of Black Mountain, below the summit</li>
+            <li>Then the rest of the Mojave</li>
           </ul>
         </div>
       </div>
       <div class="log">
-        <h3 class="sub">Devlog <time datetime="2026-12-17">17 December 2026</time></h3>
+        <h3 class="sub">Devlog <time datetime="2026-12-25">25 December 2026</time></h3>
+        <ul>
+          <li><strong>The companions are in</strong><span>Veronica, Boone, Cass, Arcade, Raul, Lily, Rex and ED-E stand where New Vegas puts them. They have talking heads and their real voices, 3,356 recorded lines between them. They can't join you yet.</span></li>
+          <li><strong>Eight more places</strong><span>Novac, Primm, Freeside, the Mojave Outpost, Black Mountain, Jacobstown, the Old Mormon Fort and the 188 Trading Post are built, with about thirty buildings you walk into the way you do in Goodsprings.</span></li>
+          <li><strong>A new world map</strong><span>The world map is made from New Vegas's own land, water, roads and buildings, seen from straight above. All nine places are on it from the start of a new game.</span></li>
+          <li><strong>Goodsprings, gone over</strong><span>Every wall of the ten buildings has been checked and fixed, inside and out, and the saloon was built again. The hills and rocks around town were redone too.</span></li>
+          <li><strong>Sunny's lesson, fixed</strong><span>It starts behind the saloon after a fade, and shooting a bottle no longer freezes the game.</span></li>
+          <li><strong>Benny, Jessup and McMurphy talk</strong><span>The three men at the graveside have talking heads of their own.</span></li>
+          <li><strong>Jacobstown's super mutants</strong><span>They use the reworked sprites, and Lily has one made to match.</span></li>
+          <li><strong>819 items</strong><span>New Vegas's weapons, armor, chems, food and the rest are in as Fallout 2 items.</span></li>
+        </ul>
+        <h3 class="sub log-older"><time datetime="2026-12-17">17 December 2026</time></h3>
         <ul>
           <li><strong>Goodsprings, played</strong><span>A 12-minute video of the actual game: you wake up at Doc Mitchell's and make your character with him, walk into every building in town, take Sunny's lesson, clear the geckos at Goodsprings Source, and pick a side between Ringo and Joe Cobb.</span></li>
           <li><strong>Talking heads</strong><span>Eight people in Goodsprings have talking heads, made from their own New Vegas faces to look like painted clay, and they speak with their real New Vegas voices, over 1,200 lines between them. They nod, blink and look away, and their lips match the words.</span></li>
@@ -643,7 +752,7 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
     <div class="wrap support">
       <div class="sec-head">
         <h2>Support the mod</h2>
-        <p>Lost Vegas is free and will stay free. So are my other mods, tools and translations. If you want to help me keep working on them, you can leave a tip. It is optional, and all you get for it is my thanks.</p>
+        <p>Lost Vegas is free and will stay free. So are my other mods, tools and translations. If you want to help me keep working on them, you can leave a tip or join one of the monthly memberships on Ko-fi. It is all optional.</p>
       </div>
       <a class="btn" href="https://ko-fi.com/hoglord" target="_blank" rel="noopener">Donate on Ko-fi</a>
     </div>
@@ -655,7 +764,7 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
         <img src="img/hoglord.png" width="420" height="420" loading="lazy" alt="HogLord's logo: a cartoon hog in a vault suit giving a thumbs up">
         <div class="sec-head">
           <h2>More from HogLord</h2>
-          <p>I make Fallout 2 mods, the tools to build them, and translations of other people's total conversions. All of it is on GitHub.</p>
+          <p>I make Fallout 2 mods, the tools to build them, and translations of other people's total conversions. All of it is on GitHub. On YouTube I'm also telling Fallout 1's story as a movie.</p>
           <p class="contact">Contact: <a href="mailto:hoglord420@gmail.com">hoglord420@gmail.com</a></p>
         </div>
         <div class="me-links">
@@ -699,6 +808,12 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
             <figcaption>The drive-in.</figcaption>
           </figure>
         </div>
+        <h4 class="sub">New weapons and deaths</h4>
+        <p>My custom characters in Redwell have new weapons and new deaths. Goat Boy made most of the weapons and animated a lot of the deaths by hand. Goat Boy is on <a href="https://www.youtube.com/@slothjohnson4724" target="_blank" rel="noopener">YouTube</a> and <a href="https://ko-fi.com/goatboy11" target="_blank" rel="noopener">Ko-fi</a>. None of this is in the download yet, the demo is still 0.8.</p>
+        <figure class="sheet-fig" style="margin-top: 0; max-width: 960px">
+          <button type="button" class="shot fit" style="--ar: 960 / 576"><img src="img/redwell/custom-weapons.gif" width="960" height="576" loading="lazy" alt="Three Redwell characters, a man in a t-shirt, a hooded man in a long coat and a policeman, drawing and firing Goat Boy's weapons"></button>
+          <figcaption>Goat Boy's weapons on my own characters.</figcaption>
+        </figure>
         <h4 class="sub">Sprites and creatures</h4>
         <div class="clips">
           <figure>
@@ -734,11 +849,19 @@ dialog img { max-width: 100%; max-height: 80vh; width: auto; height: auto; margi
 
       <div class="cards">
         <article class="card wide">
-          <img src="img/projects/gecko.jpg" width="796" height="498" loading="lazy" alt="The Gecko map editor with a copied part of a village following the cursor">
+          <img src="img/projects/muck.gif" width="960" height="616" style="aspect-ratio: 960 / 616" loading="lazy" alt="Three creatures made in M.U.C.K., moving: a cazador, a lakelurk and a night stalker">
           <div class="card-body">
-            <h3>HogLord Build of Gecko</h3>
-            <p>My build of Jan Simek's Fallout 2 map editor, with the tools I map with: pieces from other games, a library of buildings, copy and paste, and turning a render into scenery or walls.</p>
-            <a class="more" href="https://github.com/HogLord69/gecko" target="_blank" rel="noopener">Get the editor</a>
+            <h3>M.U.C.K.</h3>
+            <p>My free creation kit for Fallout 2, built on Jan Simek's map editor, Gecko. It has the tools I make my mods with: maps, pieces from other games, and new characters and creatures from 3D models. The newest version does 27 kinds of creature, gives them sounds, and is a 1.9 GB download that sets itself up.</p>
+            <a class="more" href="https://github.com/HogLord69/MUCK" target="_blank" rel="noopener">Get M.U.C.K.</a>
+          </div>
+        </article>
+        <article class="card wide">
+          <img src="img/projects/season-one.jpg" width="1280" height="720" style="aspect-ratio: 16 / 9" loading="lazy" alt="Thumbnail of Fallout Season One, chapters 1 to 10">
+          <div class="card-body">
+            <h3>Fallout 1's story as a movie</h3>
+            <p>The story of the first Fallout, chapter by chapter. It follows <a href="https://www.fanfiction.net/s/7289358/1/" target="_blank" rel="noopener">deathhamsters' novel of the game</a>. Season One is the first ten chapters in one video, a little over four hours. Chapter Twelve is the newest.</p>
+            <a class="more" href="https://youtu.be/7QiuTvugEfQ" target="_blank" rel="noopener">Watch Season One</a>
           </div>
         </article>
         <article class="card loc">
